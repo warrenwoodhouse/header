@@ -18,7 +18,7 @@ class SiteHeader extends HTMLElement {
              }
 
              .banner {
-                 position: sticky;
+                 position: sticky top;
                  top: 0;
                  z-index: 1000;
                  display: flex;
