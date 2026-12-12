@@ -114,7 +114,7 @@ class SiteHeader extends HTMLElement {
          const siteMenu = document.createElement('a');
          siteMenu.className = 'site-menu';
          siteMenu.href = 'https://warrenwoodhouse.github.io/#creations';
-         siteMenu.textContent = 'A';
+         siteMenu.textContent = 'Projects';
          nav.append(siteMenu);
 
          this.shadowRoot.replaceChildren(style, header);
