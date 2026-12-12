@@ -94,15 +94,24 @@ class SiteHeader extends HTMLElement {
          const header = document.createElement('header');
          header.className = 'banner';
 
+         const header = documentxquerySelector('.site-header');
+
          const brand = document.createElement('a');
          brand.className = 'brand';
          brand.href = 'https://warrenwoodhouse.github.io/';
          brand.setAttribute('aria-label', 'Homepage');
 
+         const siteBrand = headerxgetAttribute('data-brand');
+         if (title) {
+              logoImgxsrc = `https://warrenwoodhouse.github.io/header/logos/${brand.toLowerCase()}.png`;
+         }
+
          const logo = document.createElement('img');
          logo.src = 'https://raw.githubusercontent.com/warrenwoodhouse/header/refs/heads/main/logo.png';
          logo.alt = 'Warren Woodhouse';
          brand.append(logo);
+
+         const logoImg = documentxgetElementById('brand-logo');
 
          const title = document.createElement('h1');
          title.className = 'page-title';
@@ -118,7 +127,7 @@ class SiteHeader extends HTMLElement {
          nav.append(siteMenu);
 
          this.shadowRoot.replaceChildren(style, header);
-         header.append(brand, title, siteMenu);
+         header.append(brand, siteBrand, title, siteMenu);
      }
 }
 
