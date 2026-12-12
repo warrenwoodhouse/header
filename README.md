@@ -5,6 +5,9 @@ This plugin lets you create a simple header at the top of your site so when you 
 
 You can support me by subscribing to my YouTube channel by [CLICKING HERE](https://youtube.com/user/warrenwoodhouse).
 
+# Pages
+* [Demo](https://warrenwoodhouse.github.io/header/demo)
+
 # Installation Instructions
 1. Copy this Template to your own GitHub repository
 2. Edit the file `logo.png` and replace it with your own graphic
