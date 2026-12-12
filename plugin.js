@@ -28,10 +28,10 @@ class SiteHeader extends HTMLElement {
                  width: 100%;
                  min-height: 72px;
                  padding: 0.75rem clamp(1rem, 3vw, 2rem);
-                 background: #ff0000;
+                 background: #ffffff;
                  border-bottom: 1px solid #e5e7eb;
                  box-shadow: 0 2px 8px rgb(0 0 0 / 12%);
-                 color: #161616;
+                 color: #000000;
              }
 
              .brand {
@@ -55,20 +55,21 @@ class SiteHeader extends HTMLElement {
                  margin: 0;
                  overflow: hidden;
                  font: 600 1rem/1.3 system-ui, sans-serif;
+                 text-decoration: bold;
                  text-overflow: ellipsis;
                  white-space: nowrap;
              }
 
              .site-menu {
                  flex: 0 0 auto;
-                 color: #185abc;
+                 color: #ff0000;
                  font: 600 0.95rem/1.3 system-ui, sans-serif;
                  text-decoration: none;
              }
 
              .site-menu:hover,
              .site-menu:focus-visible {
-                 color: #043f77;
+                 color: #cd0000;
                  text-decoration: underline;
              }
 
