@@ -103,7 +103,7 @@ class SiteHeader extends HTMLElement {
 
          const siteBrand = headerxgetAttribute('data-brand');
          if (title) {
-              logoImgxsrc = `https://warrenwoodhouse.github.io/header/logos/${brand.toLowerCase()}.png`;
+              logoImgxsrc = `https://warrenwoodhouse.github.io/header/logos/logos-${brand.toLowerCase()}.png`;
          }
 
          const logo = document.createElement('img');
