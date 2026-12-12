@@ -149,7 +149,6 @@ class SiteHeader extends HTMLElement {
         });
         nav.append(siteMenu);
 
-        brand.append(logo);
         header.prepend(brand);
         header.append(title, nav);
         this.shadowRoot.replaceChildren(style, header);
